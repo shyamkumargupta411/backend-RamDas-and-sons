@@ -30,6 +30,7 @@ class StockLevelSerializer(serializers.ModelSerializer):
         source="variant.product.material", read_only=True
     )
     spec_label = serializers.SerializerMethodField()
+    spec_key = serializers.CharField(source="variant.spec_key", read_only=True)
     unit_code = serializers.CharField(source="variant.unit.code", read_only=True)
     shop_type = serializers.CharField(source="shop.shop_type", read_only=True)
 
@@ -47,6 +48,7 @@ class StockLevelSerializer(serializers.ModelSerializer):
             "product_name",
             "material",
             "spec_label",
+            "spec_key",
             "unit_code",
             "quantity",
             "updated_at",
