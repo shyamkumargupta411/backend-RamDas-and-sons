@@ -154,6 +154,7 @@ class DashboardView(APIView):
                     "product_code": lvl.variant.product.code,
                     "product_name": lvl.variant.product.name,
                     "spec_label": lvl.variant.spec_key,
+                    "spec_key": lvl.variant.spec_key,
                     "unit_code": lvl.variant.unit.code,
                     "quantity": lvl.quantity,
                 })
